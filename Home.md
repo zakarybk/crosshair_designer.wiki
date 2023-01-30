@@ -1,1 +1,1 @@
-Welcome to the crosshair_designer wiki!
+[Support Weapons](https://github.com/zakarybk/crosshair_designer/wiki/Compatible-Weapon-Packs)

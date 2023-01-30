@@ -17,6 +17,6 @@
 * [FA:S](https://steamcommunity.com/sharedfiles/filedetails/?id=180507408)
 * [Team Fortress 2](https://steamcommunity.com/workshop/filedetails/?id=949733637)
 * [TFA](https://steamcommunity.com/sharedfiles/filedetails/?id=2840031720)
-* [[tsp] Crysis Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=1257784914)
+* [tsp](https://steamcommunity.com/workshop/filedetails/?id=1232751938)
 * [TTT Weapon Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=194965598)
 * [Unreal Tournament](https://steamcommunity.com/workshop/filedetails/?id=189453748)

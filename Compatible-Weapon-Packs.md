@@ -1,5 +1,6 @@
 # List of supported weapon packs
 
+* [ACT3](https://steamcommunity.com/sharedfiles/filedetails/?id=1631362949)
 * [ArcCW](https://steamcommunity.com/workshop/filedetails/?id=2131186647)
 * [ARC9](https://steamcommunity.com/workshop/filedetails/?id=2910623599)
 * [Counter-Strike: Global Offensive Sniper Rifle Pack](https://steamcommunity.com/workshop/filedetails/?id=1244760503)
@@ -17,6 +18,7 @@
 * [FA:S](https://steamcommunity.com/sharedfiles/filedetails/?id=180507408)
 * [Team Fortress 2](https://steamcommunity.com/workshop/filedetails/?id=949733637)
 * [TFA](https://steamcommunity.com/sharedfiles/filedetails/?id=2840031720)
+* [Titanfall Heavy Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=840091742)
 * [tsp](https://steamcommunity.com/workshop/filedetails/?id=1232751938)
 * [TTT Weapon Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=194965598)
 * [Unreal Tournament](https://steamcommunity.com/workshop/filedetails/?id=189453748)

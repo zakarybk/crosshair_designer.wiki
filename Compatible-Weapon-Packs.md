@@ -3,6 +3,7 @@
 * [ACT3](https://steamcommunity.com/sharedfiles/filedetails/?id=1631362949)
 * [ArcCW](https://steamcommunity.com/workshop/filedetails/?id=2131186647)
 * [ARC9](https://steamcommunity.com/workshop/filedetails/?id=2910623599)
+* [Call Of Duty 4 Modern Warfare](https://steamcommunity.com/workshop/filedetails/?id=1510230490)
 * [Counter-Strike: Global Offensive Sniper Rifle Pack](https://steamcommunity.com/workshop/filedetails/?id=1244760503)
 * [Classic CS:S](https://steamcommunity.com/workshop/filedetails/?id=124725938)
 * [CW 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=349050451)

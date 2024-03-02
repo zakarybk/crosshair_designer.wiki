@@ -19,6 +19,7 @@
 * [PWB 2](https://steamcommunity.com/workshop/filedetails/?id=1470000498)
 * [FA:S](https://steamcommunity.com/sharedfiles/filedetails/?id=180507408)
 * [Quake 4 SWEPs](https://steamcommunity.com/sharedfiles/filedetails/?id=1341861055)
+* [[TacRP] Tactical RP Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2588031232)
 * [Team Fortress 2](https://steamcommunity.com/workshop/filedetails/?id=949733637)
 * [TFA](https://steamcommunity.com/sharedfiles/filedetails/?id=2840031720)
 * [Titanfall Heavy Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=840091742)
